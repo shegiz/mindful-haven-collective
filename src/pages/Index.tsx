@@ -40,6 +40,10 @@ const Index = () => {
       title: "Pszichológus",
       specialties: ["Pszichológiai tanácsadás", "Szülőkonzultáció", "Autogén tréning"],
     },
+    { name: "Szabó Ágoston",
+      title: "Klinikai szakpszichológus, gyermek-, serdülő-, pár- és családterapeuta",
+      specialties: ["Egyéni felnőtt terápia", "Gyermek- és serdülő ellátás", "Pár- és családterápia"],
+    },
     {
       name: "Dr. Szentes Annamária",
       title: "Alapító, szakmai vezető, klinikai gyermek szakpszichológus, pár-és családterapeuta, meseterapeuta és gyermekpszichodráma vezető",
