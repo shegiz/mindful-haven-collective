@@ -85,6 +85,13 @@ const Psychologists = () => {
       specialties: ["Gyermekpszichológia", "Ifjúsági pszichológia", "Családterápia"],
       image: "/vasar.jpg",
       shortBio: "Vásárhelyi Kriszta vagyok, pszichológus, gyermekdráma asszisztens, tréner, képzésben levő pár-és csaldterapeuta és képzésben levő komplex integratív terapeuta, az International Business School oktatója, az Erdőmerülés szakmai vezetője.\nJelenleg szabadúszóként dolgozom, egyéni- és családterápiás munkám mellett oktatással és nem-formális tanulással foglalkozom. Integrált módszertannal dolgozom, ahol a mélyebb, tudat alatt megélt élmények mellett helyet kapnak verbális módszerek és kognitív technikák, valamint az alkotás, a játék és a természetkapcsolat.\nA B61 Rendelőben végzett tevékenységeim: online párterápia, természetkapcsolati önismereti programok és tréningek."
+    },
+    { id: "foldvary-zsofia",
+      name: "Földváry Zsófia",
+      title: "Pszichológus, gyermekpszichodráma vezető",
+      specialties: ["Gyermekpszichodráma", "Egyéni gyermekterápia", "Családterápia"],
+      image: "/foldvary.jpg",
+      shortBio: "Földváry Zsófia vagyok, pszichológus, gyermekpszichodráma vezető. A B61 Rendelőben gyermekpszichodráma csoportokat vezetek, valamint egyéni gyermekterápiás folyamatokat kísérek. Hiszem, hogy a pszichológiai munka során a gyermekek számára a játék a legtermészetesebb nyelv, amelyen keresztül kifejezhetik érzéseiket és feldolgozhatják élményeiket. A pszichodráma módszerét alkalmazva a gyermekek kreatív módon fedezhetik fel belső világukat, és megtanulhatják, hogyan kezeljék a kihívásokat. Emellett szülőkonzultációkat is tartok, hogy támogassam a családokat a gyermekek fejlődésében és jólétében."
     }    
   ];
 
