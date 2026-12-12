@@ -41,7 +41,7 @@ const Index = () => {
       specialties: ["Pszichológiai tanácsadás", "Szülőkonzultáció", "Autogén tréning"],
     },
     { name: "Szabó Ágoston",
-      title: "Klinikai szakpszichológus, gyermek-, serdülő-, pár- és családterapeuta",
+      title: "Klinikai szakpszichológus",
       specialties: ["Egyéni felnőtt terápia", "Gyermek- és serdülő ellátás", "Pár- és családterápia"],
     },
     {

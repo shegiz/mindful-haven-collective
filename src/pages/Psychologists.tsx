@@ -57,7 +57,7 @@ const Psychologists = () => {
     },
     { id: "szabo-agoston",
       name: "Szabó Ágoston",
-      title: "Klinikai szakpszichológus, gyermek-, serdülő-, pár- és családterapeuta",
+      title: "Klinikai szakpszichológus",
       specialties: ["Egyéni felnőtt terápia", "Gyermek- és serdülő ellátás", "Pár- és családterápia"],
       image: "/szabo.jpg",
       shortBio: "Szabó Ágoston vagyok, klinikai szakpszichológus. Pályám kezdetén iskolapszichológusként, majd pedagógiai szakszolgálatokban dolgoztam, később pszichiátriai ellátásban, valamint idősotthoni környezetben szereztem tapasztalatokat. Az intézményi munka mellett fokozatosan építettem fel magánrendelésemet, először Budapesten, majd Szentendrén. Jelenleg elsősorban felnőttekkel dolgozom egyéni terápiás keretek között, emellett szülőket kísérek nevelési kérdésekben, valamint serdülőkkel és gyermekekkel is foglalkozom. Szakmai szemléletemet a folyamatos önismereti munka, a szupervízió és a szakmai továbbképzések formálják. Hiszem, hogy a terápiás kapcsolatban megszülető megértés lehetőséget teremthet arra, hogy közelebb kerüljünk önmagunkhoz és környezetünkhöz. További információkért látogasson el honlapomra: szaboagoston.hu"
