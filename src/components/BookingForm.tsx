@@ -25,7 +25,6 @@ import {
 
 const psychologists = [
   { id: "almassy-foldvary-zsofia", name: "Almássy-Földváry Zsófia" },
-  { id: "foldvary-zsofia", name: "Földváry Zsófia" },
   { id: "javorszky-eszter", name: "Jávorszky Eszter" },
   { id: "jeney-gabriella", name: "Jeney Gabriella" },
   { id: "jozsa-balazs", name: "Józsa Balázs" },

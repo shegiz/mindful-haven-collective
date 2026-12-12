@@ -15,13 +15,6 @@ const Psychologists = () => {
       image: "/almassy.jpg",
       shortBio: "Almássy-Földváry Zsófi vagyok, okleveles pszichológus (Fejlődés- és klinikai gyermekpszichológia szakirány). Jelenleg a Pest Vármegyei Pedagógiai Szakszolgálat Váci Tagintézményének pszichológusa vagyok. Pszichológusi munkám része a nevelési tanácsadás feladatainak ellátása, valamint a tankerületi szakértői bizottsági tevékenység, azon belül beilleszkedési, tanulási és magatartási nehézségek feltárása és iskolaérettségi vizsgálatok. Ezt megelőzően speciális gyermekotthonban nyújtottam pszichológusi szolgáltatást serdülők számára, majd az Óbudai Családi Tanácsadó és Gyermekvédelmi Központ Család- és Gyermekjóléti Központjában szereztem tapasztalatot.\n Hiszem, hogy a gyermekek számára a játék a legtermészetesebb nyelv. Pszichológiai munkám során integratív szemléletben játékterápiás és művészetterápiás eszközöket, projektív technikákat, valamint kognitív viselkedésterápiás eszközöket alkalmazok. Ezek segítségével térképezem fel a gyermek és serdülő belső világát, rejtett konfliktusait és érzelmi elakadásait, hatékonyan támogatva őket nehézségeik leküzdésében és önértékelésük támogatásában.\nÚgy gondolom, hogy a gyermekek pszichológiai gondozása akkor igazán hatékony, ha a szülők aktív partnerek a folyamatban. Célom, hogy a nevelési kérdéseket együtt gondolkodva, a család egyedi dinamikájához és rugalmasságához igazítva formáljuk át a harmonikus családi működés érdekében. Szeretettel várom a hozzám forduló gyermekeket, serdülőket és szüleiket."
     },
-    { id: "foldvary-zsofia",
-      name: "Földváry Zsófia",
-      title: "Pszichológus, gyermekpszichodráma vezető",
-      specialties: ["Gyermekpszichodráma", "Egyéni gyermekterápia", "Családterápia"],
-      image: "/foldvary.jpg",
-      shortBio: "Földváry Zsófia vagyok, pszichológus, gyermekpszichodráma vezető. A B61 Rendelőben gyermekpszichodráma csoportokat vezetek, valamint egyéni gyermekterápiás folyamatokat kísérek. Hiszem, hogy a pszichológiai munka során a gyermekek számára a játék a legtermészetesebb nyelv, amelyen keresztül kifejezhetik érzéseiket és feldolgozhatják élményeiket. A pszichodráma módszerét alkalmazva a gyermekek kreatív módon fedezhetik fel belső világukat, és megtanulhatják, hogyan kezeljék a kihívásokat. Emellett szülőkonzultációkat is tartok, hogy támogassam a családokat a gyermekek fejlődésében és jólétében."
-    },
     {
       id: "javorszky-eszter",
       name: "Jávorszky Eszter",
